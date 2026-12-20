@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Website Design and Development Case Study | V V R Enterprises</title><meta name="description" content="Case study: how TechRoom Global, Bengaluru designed, developed, launched and maintains the V V R Enterprises website, a fast, mobile-first static site with no frameworks.">
+<meta name="theme-color" content="#0f1b2d"><script>document.documentElement.className="js"</script><link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/ibmplexsans-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/premium.css"></head><body class="pm">
+<header><div class="wrap nav"><a class="brand" href="index.html">V V R <span>Enterprises</span></a>
+<button id="mt" aria-label="Menu" aria-expanded="false"><span></span></button>
+<nav><ul id="mu"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Contact</a></li></ul></nav></div></header>
+<main><section class="page" style="background-image:url(images/p14.jpg)"><div class="wrap"><p class="eb">Case Study</p><h1>Designing and Building the V V R Enterprises Website</h1><p>How <a href="https://techroomglobal.com" rel="noopener" class="link">TechRoom Global</a>, Bengaluru, designed, developed, launched and maintains a fast, mobile-first website for a passive fire protection service provider.</p></div></section>
+
+<section class="sec"><div class="wrap rv"><p class="eb">Overview</p><h2>The Project at a Glance</h2>
+<div class="tw"><table><tbody>
+<tr><th scope="row">Client</th><td>V V R Enterprises, Bangalore. Passive fire protection for structural steel.</td></tr>
+<tr><th scope="row">Delivered by</th><td><a href="https://techroomglobal.com" rel="noopener">TechRoom Global</a>, Bengaluru: design, development, launch and ongoing maintenance.</td></tr>
+<tr><th scope="row">Scope</th><td>Five-page business website: Home, About, Services, Projects and Contact, with an enquiry form.</td></tr>
+<tr><th scope="row">Approach</th><td>Static HTML, one stylesheet pair and three tiny scripts. No framework, no build step, no database.</td></tr>
+<tr><th scope="row">Goals</th><td>Look credible to developers, EPC contractors and consultants. Load quickly on a phone. Be easy to host and easy to update.</td></tr>
+</tbody></table></div></div></section>
+
+<section class="sec alt"><div class="wrap rv"><p class="eb">The Brief</p><h2>What the Client Needed</h2>
+<p class="lead">V V R Enterprises applies fire protection to structural steel at commercial, healthcare, aviation, infrastructure and industrial sites across several states. Its buyers are professionals who check credentials before they call. The website had to do that checking for them.</p>
+<ul>
+<li><strong>Show real work.</strong> Past and ongoing projects, the clients served and photographs from site.</li>
+<li><strong>Explain the service plainly.</strong> What steel fire protection is, how it is applied and how quality is controlled.</li>
+<li><strong>Make contact effortless.</strong> Phone, email, address and an enquiry form on one page, with the phone number one tap away on mobile.</li>
+<li><strong>Stay simple.</strong> A clean, professional look with very little technical overhead, so it is fast to serve and cheap to keep running.</li>
+</ul></div></section>
+
+<section class="sec"><div class="wrap rv"><p class="eb">Design</p><h2>Design Decisions</h2>
+<div class="split dg">
+<div class="card"><h3>Mobile first</h3><p>Site visitors and procurement staff often open a link on a phone. The layout is written for a small screen first and widened for tablet and desktop, so nothing is squeezed down from a desktop design. The menu collapses into a single button, tables scroll sideways and tap targets are generous.</p></div>
+<div class="card"><h3>Credibility over decoration</h3><p>A deep navy and red palette, a clear type hierarchy and plenty of white space. The first screen of every page states who the company is and what it does. Client logos, project tables and site photographs carry the proof, not stock imagery.</p></div>
+<div class="card"><h3>One typeface, self-hosted</h3><p>IBM Plex Sans was chosen for its legibility in technical content. It is served from the site itself as a single 46 KB WOFF2 file and preloaded, so there is no third-party font request and no flash of unstyled text.</p></div>
+<div class="card"><h3>Calm motion</h3><p>Sections fade in as they scroll into view and the header gains a shadow once the page moves. Both are small, optional enhancements. If scripting is unavailable, all content is simply visible.</p></div>
+</div></div></section>
+
+<section class="sec alt"><div class="wrap rv"><p class="eb">Structure</p><h2>Page by Page</h2>
+<div class="tw"><table><thead><tr><th>Page</th><th>Purpose</th><th>What we built</th></tr></thead><tbody>
+<tr><td>Home</td><td>Say who V V R is and prove it quickly</td><td>Hero statement, key figures, clientele logo strip, services summary, sectors served, a six-photo gallery with a full-screen viewer and a contact call to action.</td></tr>
+<tr><td>About</td><td>Company information, vision and mission, projects</td><td>Company details, vision and mission, and a summary of the work done, each linking onward to the full project list.</td></tr>
+<tr><td>Services</td><td>Explain steel fire protection</td><td>Service description, quality on site and two videos, one landscape and one portrait, each in a fixed-ratio box so the page never jumps.</td></tr>
+<tr><td>Projects</td><td>Show past work and what is under way</td><td>Separate Ongoing and Past tables, a sector filter, a client logo set and a photo gallery. Details come only from the client's own project list.</td></tr>
+<tr><td>Contact</td><td>Turn a visit into an enquiry</td><td>Phone, email and address, and an enquiry form that sends without leaving the page.</td></tr>
+</tbody></table></div></div></section>
+
+<section class="sec"><div class="wrap rv"><p class="eb">Technology</p><h2>Simple Technology, Deliberately</h2>
+<p class="lead">The client asked for a basic, professional site with very little overhead. That pointed to the plainest stack that does the job.</p>
+<ul>
+<li><strong>HTML5</strong> for every page, written by hand with semantic landmarks (header, nav, main, footer) and one heading hierarchy per page.</li>
+<li><strong>Two CSS files</strong> (about 7.5 KB base and 14 KB for the refined look), no preprocessor and no CSS framework.</li>
+<li><strong>Three small JavaScript files</strong> (about 3.7 KB in total) using only built-in browser features: the menu, the enquiry form, scroll reveals, the photo viewer and the project filter. No library is loaded.</li>
+<li><strong>Formspree</strong> receives enquiries. It needs no server of our own, so the site stays fully static.</li>
+<li><strong>Structured data</strong> (schema.org LocalBusiness) on the contact page gives search engines the company name, phone, email and address in a machine-readable form.</li>
+</ul>
+<p>Because the output is only files, it can be served from any static host or ordinary shared hosting, with HTTPS from the host and nothing to patch or keep updated on a server.</p></div></section>
+
+<section class="sec alt"><div class="wrap rv"><p class="eb">Performance</p><h2>Built to Load Fast</h2>
+<div class="tw"><table><thead><tr><th>Technique</th><th>Result</th></tr></thead><tbody>
+<tr><td>Page weight of the HTML itself</td><td>Each page is between 4.5 KB and 11 KB before images.</td></tr>
+<tr><td>Lazy-loaded images</td><td>Gallery photos and logos below the first screen load only as the visitor scrolls towards them.</td></tr>
+<tr><td>Sized images</td><td>Every image declares its width and height, so the layout does not shift as pictures arrive. Photos were resized to about 1200 px on the long edge and saved as JPEG.</td></tr>
+<tr><td>Videos on demand</td><td>Both videos use metadata-only preload. A visitor downloads only a header and first frame until they press play. Their boxes have fixed aspect ratios.</td></tr>
+<tr><td>No third-party requests</td><td>Fonts, styles, scripts and images all come from one origin, so there are no extra connections to wait for.</td></tr>
+<tr><td>Vector where possible</td><td>The favicon and several client logos are SVG, which stay sharp at any size and weigh very little.</td></tr>
+</tbody></table></div>
+<p>Figures above are file sizes taken from the delivered site. No cost or benchmark claims are made here.</p></div></section>
+
+<section class="sec"><div class="wrap rv"><p class="eb">Quality</p><h2>Accessibility, Search and Content Care</h2>
+<ul>
+<li><strong>Accessible by default.</strong> Real buttons and links, labelled menu control with an expanded state, keyboard support (Escape closes the menu and photo viewer), descriptive alt text on images and form fields with visible labels.</li>
+<li><strong>Search friendly.</strong> A unique title and description on every page, clean headings, meaningful link text and company details in structured data.</li>
+<li><strong>Honest content.</strong> Project names, sectors and figures come only from the client's own records. Nothing was invented, and no prices or commercial terms appear anywhere on the site.</li>
+<li><strong>Graceful fallbacks.</strong> If the form service is unreachable, the visitor is shown the phone number and email address instead of a silent failure.</li>
+</ul></div></section>
+
+<section class="sec alt"><div class="wrap rv"><p class="eb">Launch and Maintenance</p><h2>After the Build</h2>
+<p class="lead"><a href="https://techroomglobal.com" rel="noopener">TechRoom Global</a> launched the site and continues to maintain it for V V R Enterprises.</p>
+<ul>
+<li><strong>Simple updates.</strong> Adding a project is an edit to one table row. Replacing a photo keeps the same file name and size, so nothing else changes.</li>
+<li><strong>Documented deployment.</strong> The launch steps are written down so the site can be moved to another host without rework.</li>
+<li><strong>Low running overhead.</strong> With no server code or database, there is little to break and nothing to upgrade on a schedule.</li>
+</ul></div></section>
+
+<section class="sec"><div class="wrap rv"><p class="eb">About the Builder</p><h2>TechRoom Global, Bengaluru</h2>
+<p class="lead">TechRoom Global based in Bengaluru designs, develops, launches and maintains business websites from Bengaluru. Learn more, or talk to us about your own site.</p>
+<ul>
+<li><a href="https://techroomglobal.com" rel="noopener">TechRoom Global</a>: Company website.</li>
+<li><a href="https://techroomglobal.com/services/website-development" rel="noopener">Website Development Services</a>: how we plan and build business websites.</li>
+<li><a href="https://techroomglobal.com/faqs" rel="noopener">Website Development FAQs for B2B Businesses</a>: common questions answered.</li>
+<li><a href="https://techroomglobal.com/contact" rel="noopener">Contact TechRoom Global</a>: start a conversation.</li>
+</ul>
+<p style="margin-top:24px"><a class="btn" href="https://techroomglobal.com/contact" rel="noopener">Get Your Website Built</a></p></div></section></main>
+<footer><div class="wrap"><div class="g">
+<div><h3>V V R Enterprises</h3><p>Passive fire protection for structural steel.</p><p>60/3, 4th Cross, Manipal County Road,<br>Singsandra, Bangalore-560068</p><p>GST No: 29DIJPP4436F2ZW</p></div>
+<div><h3>Pages</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><h3>Contact</h3><ul><li>Phone: <a href="tel:+917975985695">+91 7975985695</a></li><li>Email: <a href="mailto:vvrenterprisess@gmail.com">vvrenterprisess@gmail.com</a></li></ul></div>
+</div><p class="cp">&copy; 2026 V V R Enterprises. All rights reserved. &middot; Website by <a href="https://techroomglobal.com" rel="noopener">TechRoom Global</a>, Bengaluru &middot;</p></div></footer>
+<script src="js/main.js"></script><script src="js/premium.js"></script></body></html>
