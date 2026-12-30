@@ -4,7 +4,7 @@ The site is static: plain HTML, two CSS files, three small JS file, images and t
 
 ## Before deploying
 1. Open `site/contact.html` and replace `REPLACE_WITH_FORMSPREE_FORM_ID` in the form action with the real Formspree form ID (the part after `/f/` in the endpoint, see `pending tasks.md`). The ID is meant to be public in the HTML.
-2. Once the domain is known, add `site/robots.txt` and `site/sitemap.xml` that use it.
+2. `site/sitemap.xml` and `site/robots.txt` use `https://vvrenterprises.com`. Change them only if the domain changes.
 3. Test locally (see below).
 
 ## Test locally
@@ -20,7 +20,7 @@ Upload the contents of `site/` (not the folder itself) so that `index.html` is a
 - **Cloudflare Pages**: create a project, choose direct upload (drag and drop the `site` folder), leave the build command empty and the publish directory as the folder root. Add the custom domain in the host's dashboard.
 
 ## Domain and HTTPS
-Point the domain's DNS to the host as its dashboard instructs. Enable HTTPS (automatic on Cloudflare Pages, free SSL on most shared hosts).
+The main address is `vvrenterprises.com`. Point its DNS to the host as the host's dashboard instructs, and redirect `www.vvrenterprises.com` to `https://vvrenterprises.com`. Enable HTTPS (automatic on Cloudflare Pages, free SSL on most shared hosts).
 
 ## After deploying
 - Submit a test enquiry through the Contact form and confirm it reaches the domain inbox (check spam).

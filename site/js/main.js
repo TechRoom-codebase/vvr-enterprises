@@ -10,6 +10,6 @@ if(f&&window.fetch)f.addEventListener('submit',function(e){
  fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}})
  .then(function(r){return r.json()})
  .then(function(d){if(d.ok){s.textContent='Thank you. Your enquiry has been sent. We will get back to you shortly.';f.reset()}else{throw 0}})
- .catch(function(){s.textContent='Sorry, the message could not be sent. Please call 7975985695 or email vvrenterprisess@gmail.com.'});
+ .catch(function(){s.textContent='Sorry, the message could not be sent. Please call 7975985695 or email vijay@vvrenterprises.com.'});
 });
 })();
